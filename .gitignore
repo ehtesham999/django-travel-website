@@ -1,27 +1,81 @@
+########################################
 # Python
+########################################
 __pycache__/
 *.py[cod]
 *.so
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+pip-wheel-metadata/
+*.manifest
+*.spec
 
-# Virtual environment
+########################################
+# Virtual environments
+########################################
+.venv/
 venv/
 ENV/
+env/
+
+########################################
+# Environment / secrets
+########################################
 .env
 *.env
 
+########################################
 # Django
+########################################
+# Local database files
 db.sqlite3
+db.sqlite3-journal
+
+# User-uploaded media
 /media/
-static/
 
+# Collected static (STATIC_ROOT)
+/assets/
+/static/
+
+# Do NOT ignore project static source dir
+# (STATICFILES_DIRS) so it can be versioned
+# /static/  <-- keep tracked if present
+
+########################################
 # Logs
+########################################
 *.log
+log/
+logs/
 
-# IDEs
+########################################
+# Testing / coverage / type checking
+########################################
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+########################################
+# Editors / IDEs
+########################################
 .vscode/
 .idea/
 *.iml
+.history/
 
+########################################
 # OS files
+########################################
 .DS_Store
 Thumbs.db
